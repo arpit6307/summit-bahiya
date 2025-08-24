@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Vashnavi!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 🎵 Background Music -->
+    <audio id="bg-music" loop autoplay>
+        <source src="vashnavi.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- 🎉 Confetti Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <div class="container">
+        <button class="open-button" onclick="openLetter()">Open Letter</button>
+
+        <!-- 🎂 Birthday Countdown (Initially Hidden) -->
+        <div class="countdown">
+            <h2>Time Left for Your Birthday 🎉</h2>
+            <p id="timer"></p>
+        </div>
+
+        <!-- 📜 Letter Box -->
+        <div class="letter-wrapper" id="letter-wrapper">
+            <div class="letter">
+                <h1>Happy Birthday wifey! 🎉</h1>
+
+                <p class="write-effect">
+                    Meri pyaari Vashnavi, Happy Birthday wifey! Tum meri zindagi ka sabse khoobsurat hissa ho. 
+                    Iss safar mein tumne har pal mere saath khada rehkar mujhe pyaar, himmat aur khushi di. 
+                    Tumhari hasi mere din ko roshan karti hai aur tumhari samajh mujhe behtar insaan banati hai. 
+                </p>
+                <p class="write-effect">
+                    Aaj main wada karta hoon ke main tumhara saath hamesha nibhaunga, tumhari khushi meri priority hogi, 
+                    aur har din tumhe yeh mehsoos karwaunga ki tum meri duniya ki sabse khaas insaan ho. 
+                </p>
+                <p class="write-effect">
+                    Thank you for being my wifey, meri humsafar aur meri mohabbat. 
+                    Aaj ka din humari love story ko celebrate karne aur naye sapne sajane ka din hai. ❤️
+                </p>
+
+                <p class="write-effect"><strong>Love,<br>Summit Katiyar ❤️</strong></p>
+
+                <button class="celebrate-btn" onclick="launchConfetti()">Celebrate 🎉</button>
+                <button class="surprise-btn" onclick="openSurprise()">Surprise 🎁</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 👣 Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>Developed with ❤️ by <strong>Summit Katiyar</strong></p>
+        </div>
+    </footer>
+
+    <!-- ✨ Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
